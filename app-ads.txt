@@ -1,3 +1,1 @@
-# KY Games — authorised ad sellers.
-# Add the AdMob line here once the AdMob publisher ID is known:
-# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+google.com, pub-9516221593504508, DIRECT, f08c47fec0942fa0
